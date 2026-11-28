@@ -48,17 +48,17 @@ Hello! I'm **Zahraa Mohammed**, a Computer Science student passionate about prog
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ZahraMohammedqasim&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZahraMohammedqasim&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+<a href="https://github.com/ZahraMohammedqasim">
+  <img src="https://img.shields.io/badge/GitHub-ZahraMohammedqasim-181717?style=for-the-badge&logo=github"/>
+</a>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ZahraMohammedqasim&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZahraMohammedqasim&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
 
 </div>
 
