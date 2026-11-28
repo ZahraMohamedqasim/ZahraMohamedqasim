@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./bannerCats.svg" width="100%" alt="Zahraa Mohammed Banner"/>
+<img src="./bannerCats.svg" width="100%" alt="Zahraa Mohamed Banner"/>
 
 <br/>
 
