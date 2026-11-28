@@ -48,7 +48,7 @@ Hello! I'm **Zahraa Mohammed**, a Computer Science student passionate about prog
 
 
 
-## 🚀 My Projects
+##  My Projects
 
 Some of the projects I have worked on or explored:
 
@@ -62,7 +62,7 @@ Some of the projects I have worked on or explored:
 
 ---
 
-## 🎯 My Interests
+##  My Interests
 
 - Software Development
 - Web Development
@@ -87,7 +87,7 @@ Some of the projects I have worked on or explored:
 
 <div align="center">
 
-### 💗 Code. Learn. Create. Repeat. 💗
+###  Code. Learn. Create. Repeat.  ≽^⎚˕⎚^≼
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0891b2,100:0f172a&height=120&section=footer" width="100%"/>
 
