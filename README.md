@@ -46,23 +46,7 @@ Hello! I'm **Zahraa Mohammed**, a Computer Science student passionate about prog
 - Data Structures
 - Computer Networks
 
----
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/ZahraMohammedqasim">
-  <img src="https://img.shields.io/badge/GitHub-ZahraMohammedqasim-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZahraMohammedqasim&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
----
 
 ## 🚀 My Projects
 
