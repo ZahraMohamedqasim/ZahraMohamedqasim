@@ -4,7 +4,7 @@
 
 <br/>
 
-<h2>⚡ Welcome to My Digital World ⚡</h2>
+<h2> Welcome to My Digital World </h2>
 
 <h3>Computer Science Student | Aspiring Software Developer</h3>
 
